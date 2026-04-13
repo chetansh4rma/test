@@ -2,7 +2,7 @@
 name = "fhirclient"
 requires-python = ">= 3.9"
 dependencies = [
-    "requests >= 2.4",
+    "requests >= 2.32.5",
 ]
 authors = [{ name="SMART Platforms Team", email="support@smarthealthit.org" }]
 readme = "README.md"
